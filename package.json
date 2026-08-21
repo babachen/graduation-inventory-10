@@ -1,0 +1,17 @@
+{
+  "name": "graduation-inventory-10",
+  "version": "0.1.0",
+  "private": true,
+  "description": "基于 Spring Boot + MyBatis 的企业级库存管理系统源码解析 · 工坊 product=10",
+  "license": "MIT",
+  "homepage": "https://app.bysj.site/?page=products&product=10",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/babachen/graduation-inventory-10.git"
+  },
+  "keywords": [
+    "Spring Boot",
+    "毕业设计",
+    "展示仓"
+  ]
+}
